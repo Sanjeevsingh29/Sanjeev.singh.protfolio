@@ -64,6 +64,32 @@ export interface EducationItem {
   videoUrl?: string;
 }
 
+export interface UniversityCourseItem {
+  title: string;
+  description: string;
+  icon:
+    | "Network"
+    | "FileSearch"
+    | "Lock"
+    | "Scale"
+    | "Cloud"
+    | "Crosshair"
+    | "Code"
+    | "Shield"
+    | "Calculator"
+    | "Cpu"
+    | "MessageSquare"
+    | "GitBranch"
+    | "Server"
+    | "Blocks"
+    | "Database"
+    | "Brain"
+    | "KeyRound"
+    | "Activity"
+    | "FileText"
+    | "ShieldCheck";
+}
+
 export interface UniversityTab {
   id: string;
   label: string;
@@ -73,10 +99,11 @@ export interface UniversityTab {
     | "ShieldCheck"
     | "Award"
     | "Calendar"
-    | "Sparkles"
-    | "PartyPopper";
+    | "Sparkles";
   heading: string;
   description: string;
+  coursesHeading?: string;
+  courses?: UniversityCourseItem[];
   gallery: {
     image: string;
     caption: string;
@@ -501,42 +528,121 @@ export const portfolioData = {
         icon: "BookOpen",
         heading: "Cybersecurity & Blockchain Track",
         description:
-          "Focused coursework in Computer Science & Engineering with specialized training in Cybersecurity, Blockchain fundamentals, C/C++ programming, and Linux systems.",
-        gallery: [
+          "Focused coursework in Computer Science & Engineering covering programming, data structures, operating systems, network security, cryptography, ethical hacking, blockchain technology, AI/ML for security, cloud security, and risk management.",
+        courses: [
           {
-            image: "/images/tab-acad-1.jpg",
-            caption: "Systems & C++ Labs",
-            aspect: "landscape",
+            title: "Introduction to Programming & Data Structures",
+            description:
+              "Foundational programming paradigms, control structures, pointers, recursion, arrays, linked lists, stacks, and queues.",
+            icon: "Code",
           },
           {
-            image: "/images/tab-acad-2.jpg",
-            caption: "Network Security Studies",
-            aspect: "landscape",
+            title: "Principles of Cyber Security",
+            description:
+              "Core security principles (CIA triad), threat landscapes, authentication mechanisms, security policies, and foundational defense concepts.",
+            icon: "Shield",
           },
           {
-            image: "/images/tab-acad-3.jpg",
-            caption: "Blockchain Architecture",
-            aspect: "landscape",
+            title: "Mathematics for Engineers",
+            description:
+              "Linear algebra, calculus, discrete mathematics, probability, and mathematical modeling used in computing and cryptography.",
+            icon: "Calculator",
+          },
+          {
+            title: "Digital Logic & Computer Organization",
+            description:
+              "Boolean algebra, logic gates, combinational and sequential circuits, CPU architecture, instruction cycles, and memory hierarchy.",
+            icon: "Cpu",
+          },
+          {
+            title: "Communication Skills",
+            description:
+              "Technical communication, structured presentations, professional writing, active listening, and collaborative workplace communication.",
+            icon: "MessageSquare",
+          },
+          {
+            title: "Advanced Data Structures & Algorithms",
+            description:
+              "Trees, graphs, hashing, greedy and dynamic programming techniques, sorting optimization, and asymptotic time-space complexity.",
+            icon: "GitBranch",
+          },
+          {
+            title: "Operating Systems & Network Security",
+            description:
+              "Process management, memory scheduling, file systems, kernel hardening, firewalls, intrusion detection, and secure network protocols.",
+            icon: "Server",
+          },
+          {
+            title: "Fundamentals of Blockchain Technology",
+            description:
+              "Distributed ledgers, consensus mechanisms, cryptographic hashing, Merkle trees, decentralized networks, and blockchain architecture.",
+            icon: "Blocks",
+          },
+          {
+            title: "DBMS",
+            description:
+              "Relational data modeling, SQL querying, normalization, transaction management, indexing, and database security controls.",
+            icon: "Database",
+          },
+          {
+            title: "AI Basics",
+            description:
+              "Search algorithms, knowledge representation, reasoning, introductory machine learning concepts, and intelligent agent design.",
+            icon: "Brain",
+          },
+          {
+            title: "Cryptography & Secure Systems",
+            description:
+              "Symmetric and asymmetric encryption, public key infrastructure (PKI), digital signatures, hashing, and secure protocol design.",
+            icon: "KeyRound",
+          },
+          {
+            title: "Ethical Hacking & Penetration Testing",
+            description:
+              "Reconnaissance, vulnerability scanning, exploitation techniques, web and network security testing, and remediation reporting.",
+            icon: "Crosshair",
+          },
+          {
+            title: "Smart Contracts & Blockchain Applications",
+            description:
+              "Decentralized application (dApp) development, smart contract design, gas optimization, and smart contract security auditing.",
+            icon: "Blocks",
+          },
+          {
+            title: "ML for Security Applications",
+            description:
+              "Anomaly detection, phishing and malware classification, threat scoring models, feature engineering, and automated security analytics.",
+            icon: "Activity",
+          },
+          {
+            title: "Research Methodology & Technical Writing",
+            description:
+              "Literature review, experimental design, quantitative analysis, academic citation standards, and structured technical documentation.",
+            icon: "FileText",
+          },
+          {
+            title: "Advanced Topics in Blockchain",
+            description:
+              "Layer-2 scaling, zero-knowledge proofs, cross-chain interoperability, enterprise permissioned ledgers, and emerging consensus protocols.",
+            icon: "Blocks",
+          },
+          {
+            title: "Cloud Security & Data Privacy",
+            description:
+              "Cloud architecture protection, identity and access management, encryption at rest and in transit, compliance, and privacy controls.",
+            icon: "Cloud",
+          },
+          {
+            title: "Cybersecurity Risk Management",
+            description:
+              "Risk assessment frameworks, threat modeling, vulnerability prioritization, business continuity planning, and security governance.",
+            icon: "ShieldCheck",
           },
         ],
+        gallery: [],
         banner: {
           image: "/images/tab-banner-acad-classroom.jpg",
           caption: "B.Tech CSE — Cybersecurity & Blockchain Specialization",
-        },
-      },
-      {
-        id: "festival",
-        label: "Festival",
-        icon: "PartyPopper",
-        heading: "Campus Festivals & Celebrations",
-        description:
-          "Experiencing vibrant cultural festivals, concerts and student celebrations across Lovely Professional University, reflecting campus energy, community spirit and memorable moments beyond classrooms.",
-        gallery: [],
-        banner: {
-          image: "",
-          caption: "Lovely Professional University — Campus Festival Moments",
-          localVideoUrl: "/videos/lpu-festival.mp4",
-          videoBadge: "Campus Festival Video",
         },
       },
       {
@@ -546,6 +652,45 @@ export const portfolioData = {
         heading: "Hands-On Labs & CTF Practice",
         description:
           "Applying classroom security theory in practical environments through TryHackMe rooms, Kali Linux forensics, shell scripting and real-time URL threat intelligence.",
+        coursesHeading: "Security Practice Areas & Domains",
+        courses: [
+          {
+            title: "CompTIA Network+",
+            description:
+              "Networking fundamentals, TCP/IP architecture, routing and switching, wireless protocols, and network security troubleshooting.",
+            icon: "Network",
+          },
+          {
+            title: "Digital Forensics",
+            description:
+              "Evidence acquisition, disk and memory analysis, artifact recovery, chain-of-custody documentation, and cybercrime investigation techniques.",
+            icon: "FileSearch",
+          },
+          {
+            title: "Securing Computing Systems",
+            description:
+              "Operating system hardening, access control models, vulnerability mitigation, endpoint defense, and system-level security architecture.",
+            icon: "Lock",
+          },
+          {
+            title: "Cloud Computing",
+            description:
+              "Cloud service models, virtualization, distributed infrastructure, identity and access management, cloud security, and data privacy.",
+            icon: "Cloud",
+          },
+          {
+            title: "Cyber Law",
+            description:
+              "Information technology regulations, digital evidence admissibility, data privacy frameworks, compliance, and cybercrime legal standards.",
+            icon: "Scale",
+          },
+          {
+            title: "Penetration Testing (Pentesting)",
+            description:
+              "Ethical hacking methodologies, reconnaissance, vulnerability enumeration, controlled exploitation, web and network assessment, and security remediation reporting.",
+            icon: "Crosshair",
+          },
+        ],
         gallery: [
           {
             image: "/images/tab-labs-1.jpg",

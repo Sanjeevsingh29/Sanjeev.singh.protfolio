@@ -47,7 +47,7 @@ export function InternshipsSection() {
           }
         }
       },
-      { threshold: 0.1 }
+      { threshold: 0.01 }
     );
 
     for (const el of Object.values(cardRefs.current)) {
@@ -67,7 +67,7 @@ export function InternshipsSection() {
   }, [modal]);
 
   return (
-    <section id="internships" className="py-20 bg-white">
+    <section id="internships" className="scroll-mt-20 py-20 bg-white">
       <div className="container px-4 md:px-6 mx-auto max-w-5xl">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-navy-900 mb-3">
@@ -236,7 +236,7 @@ export function InternshipsSection() {
                               onClick={() =>
                                 setModal({ type: "offerLetter", item })
                               }
-                              className="inline-flex items-center gap-1.5 border border-slate-300 bg-slate-50 hover:bg-slate-100 text-slate-800 text-xs sm:text-sm font-medium px-3.5 py-1.5 rounded-md transition-colors"
+                              className="inline-flex items-center gap-1.5 border border-slate-300 bg-slate-50 hover:bg-slate-100 text-slate-800 text-xs sm:text-sm font-medium min-h-[44px] px-3.5 py-2 rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
                             >
                               <FileText className="h-3.5 w-3.5" />
                               View Offer Letter
@@ -249,7 +249,7 @@ export function InternshipsSection() {
                                 "Offer_Letter.pdf"
                               }
                               aria-label="Download Offer Letter PDF"
-                              className="inline-flex items-center gap-1 text-xs font-medium text-emerald-700 hover:text-emerald-800 px-2 py-1.5 rounded-md hover:bg-emerald-50 transition-colors"
+                              className="inline-flex items-center gap-1 text-xs font-medium text-emerald-700 hover:text-emerald-800 min-h-[44px] px-3 py-2 rounded-md hover:bg-emerald-50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
                             >
                               <Download className="h-3.5 w-3.5" />
                               PDF
@@ -295,7 +295,7 @@ export function InternshipsSection() {
                 type="button"
                 onClick={() => setModal(null)}
                 aria-label="Close certificate preview"
-                className="p-1.5 rounded-md text-slate-600 hover:bg-slate-100 transition-colors"
+                className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-md text-slate-600 hover:bg-slate-100 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -314,7 +314,7 @@ export function InternshipsSection() {
                 href={modal.item.certificatePreviewUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium text-slate-700 hover:text-emerald-700 transition-colors"
+                className="inline-flex items-center gap-1.5 min-h-[44px] py-2 px-2 -ml-2 rounded-md text-xs sm:text-sm font-medium text-slate-700 hover:text-emerald-700 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
               >
                 Open Image in New Tab
                 <ExternalLink className="h-3.5 w-3.5" />
@@ -326,7 +326,7 @@ export function InternshipsSection() {
                   download={
                     modal.item.certificateDownloadName ?? "Certificate.pdf"
                   }
-                  className="inline-flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white text-xs sm:text-sm font-medium px-4 py-2 rounded-md transition-colors"
+                  className="inline-flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white text-xs sm:text-sm font-medium min-h-[44px] px-4 py-2 rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
                 >
                   <Download className="h-4 w-4" />
                   Download Certificate (PDF)
@@ -366,7 +366,7 @@ export function InternshipsSection() {
                 type="button"
                 onClick={() => setModal(null)}
                 aria-label="Close offer letter preview"
-                className="p-1.5 rounded-md text-slate-600 hover:bg-slate-100 transition-colors"
+                className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-md text-slate-600 hover:bg-slate-100 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -385,7 +385,7 @@ export function InternshipsSection() {
                 href={modal.item.offerLetterPdfUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium text-slate-700 hover:text-emerald-700 transition-colors"
+                className="inline-flex items-center gap-1.5 min-h-[44px] py-2 px-2 -ml-2 rounded-md text-xs sm:text-sm font-medium text-slate-700 hover:text-emerald-700 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
               >
                 Open PDF in New Tab
                 <ExternalLink className="h-3.5 w-3.5" />
@@ -396,7 +396,7 @@ export function InternshipsSection() {
                 download={
                   modal.item.offerLetterDownloadName ?? "Offer_Letter.pdf"
                 }
-                className="inline-flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white text-xs sm:text-sm font-medium px-4 py-2 rounded-md transition-colors"
+                className="inline-flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white text-xs sm:text-sm font-medium min-h-[44px] px-4 py-2 rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
               >
                 <Download className="h-4 w-4" />
                 Download Offer Letter (PDF)

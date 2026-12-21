@@ -132,7 +132,7 @@ export function AchievementsSection() {
           observer.disconnect();
         }
       },
-      { threshold: 0.08 }
+      { threshold: 0.01 }
     );
 
     observer.observe(el);
@@ -153,7 +153,7 @@ export function AchievementsSection() {
   return (
     <section
       id="achievements"
-      className="py-20 bg-gradient-to-b from-slate-50 to-white"
+      className="scroll-mt-20 py-20 bg-gradient-to-b from-slate-50 to-white"
     >
       <div
         ref={sectionRef}
@@ -188,7 +188,7 @@ export function AchievementsSection() {
             role="tab"
             aria-selected={activeFilter === "all"}
             onClick={() => setActiveFilter("all")}
-            className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-all border ${
+            className={`inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-full text-sm font-medium transition-all border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
               activeFilter === "all"
                 ? "bg-emerald-700 text-white border-emerald-700 shadow-sm"
                 : "bg-white text-sand-700 border-slate-200 hover:border-emerald-300 hover:text-emerald-700"
@@ -216,7 +216,7 @@ export function AchievementsSection() {
                 role="tab"
                 aria-selected={isActive}
                 onClick={() => setActiveFilter(cat.id)}
-                className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-all border ${
+                className={`inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-full text-sm font-medium transition-all border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
                   isActive
                     ? "bg-emerald-700 text-white border-emerald-700 shadow-sm"
                     : "bg-white text-sand-700 border-slate-200 hover:border-emerald-300 hover:text-emerald-700"

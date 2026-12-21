@@ -27,7 +27,7 @@ export function Footer() {
             type="button"
             onClick={scrollToTop}
             aria-label="Scroll to top"
-            className="p-3 bg-white rounded-full shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300 mb-6 group"
+            className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center p-3 bg-white rounded-full shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300 mb-6 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
           >
             <ArrowUp className="h-5 w-5 text-emerald-700 group-hover:animate-bounce" />
           </button>
@@ -59,14 +59,14 @@ export function Footer() {
             <a
               href={`mailto:${profile.email}`}
               aria-label="Email"
-              className="p-2.5 rounded-full text-sand-600 hover:text-emerald-700 hover:bg-white hover:scale-110 transition-all"
+              className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center p-2.5 rounded-full text-sand-600 hover:text-emerald-700 hover:bg-white hover:scale-110 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
             >
               <Mail className="h-5 w-5" />
             </a>
             <a
               href={`tel:${profile.phone.replace(/\s+/g, "")}`}
               aria-label="Phone"
-              className="p-2.5 rounded-full text-sand-600 hover:text-emerald-700 hover:bg-white hover:scale-110 transition-all"
+              className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center p-2.5 rounded-full text-sand-600 hover:text-emerald-700 hover:bg-white hover:scale-110 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
             >
               <Phone className="h-5 w-5" />
             </a>
@@ -75,7 +75,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              className="p-2.5 rounded-full text-sand-600 hover:text-emerald-700 hover:bg-white hover:scale-110 transition-all"
+              className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center p-2.5 rounded-full text-sand-600 hover:text-emerald-700 hover:bg-white hover:scale-110 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
             >
               <Linkedin className="h-5 w-5" />
             </a>
@@ -84,7 +84,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="p-2.5 rounded-full text-sand-600 hover:text-emerald-700 hover:bg-white hover:scale-110 transition-all"
+              className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center p-2.5 rounded-full text-sand-600 hover:text-emerald-700 hover:bg-white hover:scale-110 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
             >
               <Github className="h-5 w-5" />
             </a>
@@ -93,7 +93,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
-              className="p-2.5 rounded-full text-sand-600 hover:text-emerald-700 hover:bg-white hover:scale-110 transition-all"
+              className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center p-2.5 rounded-full text-sand-600 hover:text-emerald-700 hover:bg-white hover:scale-110 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
             >
               <Instagram className="h-5 w-5" />
             </a>
@@ -102,7 +102,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Facebook"
-              className="p-2.5 rounded-full text-sand-600 hover:text-emerald-700 hover:bg-white hover:scale-110 transition-all"
+              className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center p-2.5 rounded-full text-sand-600 hover:text-emerald-700 hover:bg-white hover:scale-110 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
             >
               <Facebook className="h-5 w-5" />
             </a>

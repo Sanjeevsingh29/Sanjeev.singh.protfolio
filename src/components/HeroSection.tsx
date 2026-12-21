@@ -7,7 +7,7 @@ export function HeroSection() {
   return (
     <section
       id="hero"
-      className="pt-28 pb-20 md:pt-36 md:pb-28 bg-gradient-to-br from-emerald-50 via-sand-50 to-white"
+      className="scroll-mt-20 pt-28 pb-20 md:pt-36 md:pb-28 bg-gradient-to-br from-emerald-50 via-sand-50 to-white"
     >
       <div className="container px-4 md:px-6 mx-auto">
         <div className="flex flex-col md:flex-row items-center gap-8 md:gap-16">
@@ -42,17 +42,17 @@ export function HeroSection() {
             </p>
 
             {/* Quick Contact Row */}
-            <div className="flex flex-wrap gap-x-4 gap-y-1 sm:gap-5 justify-center md:justify-start mb-6 text-sm font-medium">
+            <div className="flex flex-wrap gap-x-3 gap-y-1 sm:gap-5 justify-center md:justify-start mb-6 text-sm font-medium">
               <a
                 href={`mailto:${profile.email}`}
-                className="inline-flex items-center gap-2 py-2 px-1 text-sand-700 hover:text-emerald-700 transition-colors"
+                className="inline-flex items-center gap-2 min-h-[44px] py-2 px-2.5 rounded-md text-sand-700 hover:text-emerald-700 hover:bg-emerald-50/70 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
               >
                 <Mail className="h-4 w-4" />
                 Email
               </a>
               <a
                 href={`tel:${profile.phone.replace(/\s+/g, "")}`}
-                className="inline-flex items-center gap-2 py-2 px-1 text-sand-700 hover:text-emerald-700 transition-colors"
+                className="inline-flex items-center gap-2 min-h-[44px] py-2 px-2.5 rounded-md text-sand-700 hover:text-emerald-700 hover:bg-emerald-50/70 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
               >
                 <Phone className="h-4 w-4" />
                 Phone
@@ -61,7 +61,7 @@ export function HeroSection() {
                 href={profile.linkedinUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 py-2 px-1 text-sand-700 hover:text-emerald-700 transition-colors"
+                className="inline-flex items-center gap-2 min-h-[44px] py-2 px-2.5 rounded-md text-sand-700 hover:text-emerald-700 hover:bg-emerald-50/70 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
               >
                 <Linkedin className="h-4 w-4" />
                 LinkedIn
@@ -70,7 +70,7 @@ export function HeroSection() {
                 href={profile.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 py-2 px-1 text-sand-700 hover:text-emerald-700 transition-colors"
+                className="inline-flex items-center gap-2 min-h-[44px] py-2 px-2.5 rounded-md text-sand-700 hover:text-emerald-700 hover:bg-emerald-50/70 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
               >
                 <Github className="h-4 w-4" />
                 GitHub
@@ -81,7 +81,7 @@ export function HeroSection() {
             <div className="flex flex-wrap gap-4 justify-center md:justify-start">
               <a
                 href={`mailto:${profile.email}`}
-                className="inline-flex items-center justify-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white font-medium h-10 px-5 py-2 rounded-md shadow-sm transition-colors group"
+                className="inline-flex items-center justify-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white font-medium min-h-[44px] h-11 px-5 py-2 rounded-md shadow-sm transition-colors group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 focus-visible:ring-offset-2"
               >
                 Let&apos;s Connect
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

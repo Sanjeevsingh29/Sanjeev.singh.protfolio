@@ -60,7 +60,7 @@ function RevealBlock({
           observer.disconnect();
         }
       },
-      { threshold: 0.12 }
+      { threshold: 0.01 }
     );
 
     observer.observe(el);
@@ -99,7 +99,7 @@ export function EntrepreneurshipSection() {
   return (
     <section
       id="entrepreneurship"
-      className="py-20 bg-gradient-to-b from-slate-50 via-white to-emerald-50/30"
+      className="scroll-mt-20 py-20 bg-gradient-to-b from-slate-50 via-white to-emerald-50/30"
     >
       <div className="container px-4 md:px-6 mx-auto">
         {/* 1. Section Heading */}
@@ -176,12 +176,12 @@ export function EntrepreneurshipSection() {
                     ))}
                   </div>
 
-                  <div className="mt-auto pt-4 border-t border-slate-100 flex items-center justify-between gap-4">
+                  <div className="mt-auto pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
                     {venture.showcaseImages ? (
                       <button
                         type="button"
                         onClick={() => setSelectedVenture(venture)}
-                        className="inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-emerald-700 text-white text-sm font-medium px-4 py-2.5 rounded-md transition-colors shadow-sm"
+                        className="inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-emerald-700 text-white text-sm font-medium min-h-[44px] px-4 py-2.5 rounded-md transition-colors shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
                       >
                         {venture.ctaLabel}
                         <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
@@ -191,7 +191,7 @@ export function EntrepreneurshipSection() {
                         href={venture.websiteUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center justify-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-medium px-4 py-2.5 rounded-md transition-colors shadow-sm"
+                        className="inline-flex items-center justify-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-medium min-h-[44px] px-4 py-2.5 rounded-md transition-colors shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
                       >
                         {venture.ctaLabel}
                         <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -203,10 +203,10 @@ export function EntrepreneurshipSection() {
                         href={venture.websiteUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 text-xs font-medium text-sand-600 hover:text-emerald-700 transition-colors"
+                        className="inline-flex items-center gap-1.5 min-h-[44px] py-2 px-2.5 -mr-2.5 rounded-md text-xs font-medium text-sand-600 hover:text-emerald-700 hover:bg-emerald-50/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
                       >
                         {venture.websiteLabel}
-                        <ExternalLink className="h-3.5 w-3.5" />
+                        <ExternalLink className="h-3.5 w-3.5 shrink-0" />
                       </a>
                     )}
                   </div>
@@ -301,7 +301,7 @@ export function EntrepreneurshipSection() {
                 type="button"
                 onClick={() => setSelectedVenture(null)}
                 aria-label="Close venture details"
-                className="p-1.5 rounded-md text-sand-600 hover:bg-slate-100 transition-colors"
+                className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-md text-sand-600 hover:bg-slate-100 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -348,7 +348,7 @@ export function EntrepreneurshipSection() {
                     href={selectedVenture.websiteUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"
+                    className="inline-flex items-center gap-1.5 bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-semibold min-h-[44px] px-4 py-2 rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
                   >
                     Visit {selectedVenture.websiteLabel}
                     <ExternalLink className="h-3.5 w-3.5" />

@@ -3,7 +3,7 @@ import { portfolioData } from "@/data/portfolio";
 
 export function ProjectsSection() {
   return (
-    <section id="projects" className="py-20 bg-gradient-to-b from-white to-slate-50">
+    <section id="projects" className="scroll-mt-20 py-20 bg-gradient-to-b from-white to-slate-50">
       <div className="container px-4 md:px-6 mx-auto">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-navy-900 mb-4">
@@ -65,22 +65,22 @@ export function ProjectsSection() {
                   ))}
                 </div>
 
-                <div className="mt-auto pt-3 border-t border-slate-100 flex items-center gap-5 text-sm font-medium">
+                <div className="mt-auto pt-3 border-t border-slate-100 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm font-medium">
                   <a
                     href={project.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-slate-700 hover:text-emerald-700 transition-colors"
+                    className="inline-flex items-center gap-1.5 min-h-[44px] py-2 px-2 -ml-2 rounded-md text-slate-700 hover:text-emerald-700 hover:bg-emerald-50/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
                   >
-                    <Github className="h-4 w-4" />
+                    <Github className="h-4 w-4 shrink-0" />
                     GitHub Repository
                   </a>
                   {project.liveUrl && (
                     <a
                       href={project.liveUrl}
-                      className="inline-flex items-center gap-1.5 text-slate-700 hover:text-emerald-700 transition-colors"
+                      className="inline-flex items-center gap-1.5 min-h-[44px] py-2 px-2 rounded-md text-slate-700 hover:text-emerald-700 hover:bg-emerald-50/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
                     >
-                      <ExternalLink className="h-4 w-4" />
+                      <ExternalLink className="h-4 w-4 shrink-0" />
                       Live Project
                     </a>
                   )}

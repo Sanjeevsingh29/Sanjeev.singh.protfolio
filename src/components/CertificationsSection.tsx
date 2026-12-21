@@ -5,7 +5,7 @@ export function CertificationsSection() {
   return (
     <section
       id="certifications"
-      className="py-20 bg-gradient-to-b from-white to-slate-50"
+      className="scroll-mt-20 py-20 bg-gradient-to-b from-white to-slate-50"
     >
       <div className="container px-4 md:px-6 mx-auto">
         <h2 className="text-3xl md:text-4xl font-bold text-center text-navy-900 mb-12">

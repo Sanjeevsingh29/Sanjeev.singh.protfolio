@@ -1,23 +1,45 @@
 "use client";
 
-import { useState, type ReactNode } from "react";
+import { useEffect, useState, type KeyboardEvent as ReactKeyboardEvent, type ReactNode } from "react";
 import {
+  Activity,
   Award,
+  Blocks,
   BookOpen,
+  Brain,
+  Calculator,
   Calendar,
   ChevronLeft,
   ChevronRight,
+  Cloud,
+  Code,
+  Cpu,
+  Crosshair,
+  Database,
   ExternalLink,
+  FileSearch,
+  FileText,
+  GitBranch,
   GraduationCap,
+  KeyRound,
+  Lock,
   MapPin,
-  PartyPopper,
+  MessageSquare,
+  Network,
   Play,
+  Scale,
+  Server,
+  Shield,
   ShieldCheck,
   Sparkles,
   Users,
   X,
 } from "lucide-react";
-import { portfolioData, UniversityTab } from "@/data/portfolio";
+import {
+  portfolioData,
+  UniversityCourseItem,
+  UniversityTab,
+} from "@/data/portfolio";
 
 const tabIconMap: Record<UniversityTab["icon"], typeof MapPin> = {
   MapPin,
@@ -26,13 +48,35 @@ const tabIconMap: Record<UniversityTab["icon"], typeof MapPin> = {
   Award,
   Calendar,
   Sparkles,
-  PartyPopper,
 };
 
 const highlightIconMap: Record<string, typeof BookOpen> = {
   BookOpen,
   Users,
   Award,
+};
+
+const courseIconMap: Record<UniversityCourseItem["icon"], typeof Code> = {
+  Network,
+  FileSearch,
+  Lock,
+  Scale,
+  Cloud,
+  Crosshair,
+  Code,
+  Shield,
+  Calculator,
+  Cpu,
+  MessageSquare,
+  GitBranch,
+  Server,
+  Blocks,
+  Database,
+  Brain,
+  KeyRound,
+  Activity,
+  FileText,
+  ShieldCheck,
 };
 
 function YouTubeEmbed({
@@ -58,6 +102,8 @@ function TabbedShowcase({
   tabs,
   activeTabId,
   onTabChange,
+  tabPrefix,
+  tabListLabel,
   videoAnchorId,
   embedded = false,
   renderBanner,
@@ -65,6 +111,8 @@ function TabbedShowcase({
   tabs: UniversityTab[];
   activeTabId: string;
   onTabChange: (id: string) => void;
+  tabPrefix: string;
+  tabListLabel: string;
   videoAnchorId?: string;
   embedded?: boolean;
   renderBanner?: (tab: UniversityTab) => ReactNode;
@@ -79,6 +127,25 @@ function TabbedShowcase({
   const photoItems = activeTab.gallery.filter(
     (item) => !item.videoEmbedUrl && !item.description
   );
+
+  useEffect(() => {
+    if (lightboxIndex === null) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setLightboxIndex(null);
+      } else if (e.key === "ArrowLeft" && photoItems.length > 1) {
+        setLightboxIndex(
+          (prev) => (prev === null ? null : (prev - 1 + photoItems.length) % photoItems.length)
+        );
+      } else if (e.key === "ArrowRight" && photoItems.length > 1) {
+        setLightboxIndex(
+          (prev) => (prev === null ? null : (prev + 1) % photoItems.length)
+        );
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [lightboxIndex, photoItems.length]);
   const hasMixedAspects = activeTab.gallery.some((item) => item.aspect);
   const landscapeItems = activeTab.gallery.filter(
     (item) => item.aspect === "landscape"
@@ -181,6 +248,26 @@ function TabbedShowcase({
     onTabChange(id);
   };
 
+  const handleTabKeyDown = (
+    e: ReactKeyboardEvent<HTMLButtonElement>,
+    index: number
+  ) => {
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    e.preventDefault();
+    const nextIndex =
+      e.key === "ArrowRight"
+        ? (index + 1) % tabs.length
+        : (index - 1 + tabs.length) % tabs.length;
+    handleSelectTab(tabs[nextIndex].id);
+  };
+
+  const mobileTabGridClass =
+    tabs.length === 4
+      ? "grid grid-cols-2 sm:flex sm:flex-wrap"
+      : tabs.length === 3
+        ? "grid grid-cols-3 sm:flex sm:flex-wrap"
+        : "flex flex-wrap";
+
   return (
     <div
       className={
@@ -189,35 +276,80 @@ function TabbedShowcase({
           : "bg-white rounded-xl shadow-md overflow-hidden mb-10 border border-slate-200"
       }
     >
-      <div className="flex flex-wrap border-b border-slate-200 bg-white">
-        {tabs.map((tab) => {
+      <div
+        role="tablist"
+        aria-label={tabListLabel}
+        className={`${mobileTabGridClass} border-b border-slate-200 bg-white`}
+      >
+        {tabs.map((tab, index) => {
           const Icon = tabIconMap[tab.icon];
           const isActive = tab.id === activeTab.id;
           return (
             <button
               key={tab.id}
+              id={`tab-${tabPrefix}-${tab.id}`}
               type="button"
+              role="tab"
+              aria-selected={isActive}
+              aria-controls={`panel-${tabPrefix}-${tab.id}`}
               onClick={() => handleSelectTab(tab.id)}
-              className={`flex items-center gap-1.5 sm:gap-2 px-3.5 py-3 sm:px-5 sm:py-3.5 text-xs sm:text-sm font-medium whitespace-nowrap transition-colors ${
+              onKeyDown={(e) => handleTabKeyDown(e, index)}
+              className={`flex items-center justify-center sm:justify-start gap-1.5 sm:gap-2 min-h-[44px] px-2.5 py-2.5 sm:px-5 sm:py-3.5 text-xs sm:text-sm font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-purple-600 ${
                 isActive
-                  ? "text-purple-700 border-b-2 border-purple-700 bg-purple-50/40"
+                  ? "text-purple-700 border-b-2 border-purple-700 bg-purple-50/50"
                   : "text-sand-600 hover:text-purple-700 hover:bg-purple-50"
               }`}
             >
               <Icon className="h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0" />
-              {tab.label}
+              <span className="truncate">{tab.label}</span>
             </button>
           );
         })}
       </div>
 
-      <div className="p-6 md:p-8">
+      <div
+        role="tabpanel"
+        id={`panel-${tabPrefix}-${activeTab.id}`}
+        aria-labelledby={`tab-${tabPrefix}-${activeTab.id}`}
+        className="p-5 sm:p-6 md:p-8"
+      >
         <h3 className="text-xl font-bold text-purple-800 mb-2">
           {activeTab.heading}
         </h3>
         <p className="text-sand-600 text-sm mb-6 leading-relaxed">
           {activeTab.description}
         </p>
+
+        {activeTab.courses && activeTab.courses.length > 0 && (
+          <div className="mb-6">
+            <h4 className="text-xs font-semibold uppercase tracking-wider text-purple-700 mb-3">
+              {activeTab.coursesHeading ?? "Core Subjects & Specialized Coursework"}
+            </h4>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
+              {activeTab.courses.map((course) => {
+                const CourseIcon = courseIconMap[course.icon];
+                return (
+                  <div
+                    key={course.title}
+                    className="rounded-lg border border-purple-100 bg-purple-50/40 p-3.5 sm:p-4 hover:bg-purple-50/80 hover:border-purple-200 transition-colors"
+                  >
+                    <div className="flex items-center gap-2.5 mb-2">
+                      <div className="p-2 rounded-md bg-purple-100 text-purple-700 shrink-0">
+                        <CourseIcon className="h-4 w-4" />
+                      </div>
+                      <h5 className="font-bold text-sm text-navy-900 leading-snug">
+                        {course.title}
+                      </h5>
+                    </div>
+                    <p className="text-xs text-sand-600 leading-relaxed">
+                      {course.description}
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
 
         {activeTab.gallery.length > 0 && hasMixedAspects ? (
           <div
@@ -302,7 +434,7 @@ function TabbedShowcase({
               type="button"
               onClick={() => setSelectedCaption(null)}
               aria-label="Close subject description"
-              className="p-1 rounded-md text-purple-700 hover:bg-purple-100 transition-colors shrink-0"
+              className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-md text-purple-700 hover:bg-purple-100 transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-600"
             >
               <X className="h-4 w-4" />
             </button>
@@ -351,7 +483,7 @@ function TabbedShowcase({
                   href={activeTab.banner.videoUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-purple-700 hover:text-purple-900 font-medium transition-colors"
+                  className="inline-flex items-center gap-1.5 min-h-[44px] py-2 px-2.5 -mr-2.5 rounded-md text-purple-700 hover:text-purple-900 hover:bg-purple-50 font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-600"
                 >
                   Watch on YouTube
                   <ExternalLink className="h-3.5 w-3.5" />
@@ -373,6 +505,9 @@ function TabbedShowcase({
         ) : null}
         {lightboxIndex !== null && photoItems[lightboxIndex] && (
           <div
+            role="dialog"
+            aria-modal="true"
+            aria-label={photoItems[lightboxIndex].caption}
             className="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4"
             onClick={() => setLightboxIndex(null)}
           >
@@ -384,7 +519,7 @@ function TabbedShowcase({
                 type="button"
                 onClick={() => setLightboxIndex(null)}
                 aria-label="Close photo preview"
-                className="absolute -top-11 right-0 p-2 rounded-full bg-white/15 hover:bg-white/25 text-white transition-colors"
+                className="fixed top-4 right-4 sm:absolute sm:-top-12 sm:right-0 min-h-[44px] min-w-[44px] flex items-center justify-center rounded-full bg-white/15 hover:bg-white/25 text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white z-10"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -399,7 +534,7 @@ function TabbedShowcase({
                         (lightboxIndex - 1 + photoItems.length) % photoItems.length
                       )
                     }
-                    className="absolute left-2 p-2 rounded-full bg-black/60 hover:bg-black/80 text-white transition-colors"
+                    className="absolute left-2 min-h-[44px] min-w-[44px] flex items-center justify-center rounded-full bg-black/60 hover:bg-black/80 text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
                   >
                     <ChevronLeft className="h-6 w-6" />
                   </button>
@@ -418,7 +553,7 @@ function TabbedShowcase({
                     onClick={() =>
                       setLightboxIndex((lightboxIndex + 1) % photoItems.length)
                     }
-                    className="absolute right-2 p-2 rounded-full bg-black/60 hover:bg-black/80 text-white transition-colors"
+                    className="absolute right-2 min-h-[44px] min-w-[44px] flex items-center justify-center rounded-full bg-black/60 hover:bg-black/80 text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
                   >
                     <ChevronRight className="h-6 w-6" />
                   </button>
@@ -444,7 +579,7 @@ export function UniversitySection() {
   return (
     <section
       id="university"
-      className="py-20 bg-gradient-to-b from-emerald-50/50 to-teal-50/30"
+      className="scroll-mt-20 py-20 bg-gradient-to-b from-emerald-50/50 to-teal-50/30"
     >
       <div className="container px-4 md:px-6 mx-auto">
         {/* Header */}
@@ -507,7 +642,7 @@ export function UniversitySection() {
                   href={university.websiteUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-purple-700 hover:bg-purple-800 text-white font-medium px-5 py-2.5 rounded-md transition-colors text-sm"
+                  className="inline-flex items-center gap-2 bg-purple-700 hover:bg-purple-800 text-white font-medium min-h-[44px] px-5 py-2.5 rounded-md transition-colors text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-600 focus-visible:ring-offset-2"
                 >
                   Visit University Website
                   <ChevronRight className="h-4 w-4" />
@@ -515,7 +650,7 @@ export function UniversitySection() {
                 <a
                   href="#lpu-campus-video"
                   onClick={() => setActiveTabId("campus")}
-                  className="inline-flex items-center gap-2 border border-purple-200 bg-purple-50 hover:bg-purple-100 text-purple-800 font-medium px-5 py-2.5 rounded-md transition-colors text-sm"
+                  className="inline-flex items-center gap-2 border border-purple-200 bg-purple-50 hover:bg-purple-100 text-purple-800 font-medium min-h-[44px] px-5 py-2.5 rounded-md transition-colors text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-600"
                 >
                   <Play className="h-4 w-4 fill-purple-700 text-purple-700" />
                   Watch Campus Video
@@ -530,6 +665,8 @@ export function UniversitySection() {
           tabs={university.tabs}
           activeTabId={activeTabId}
           onTabChange={setActiveTabId}
+          tabPrefix="lpu"
+          tabListLabel="Lovely Professional University sections"
           videoAnchorId="lpu-campus-video"
         />
 
@@ -554,6 +691,8 @@ export function UniversitySection() {
             tabs={juniorCollege.tabs}
             activeTabId={activeJrTabId}
             onTabChange={setActiveJrTabId}
+            tabPrefix="jr"
+            tabListLabel="Sanskruti Jr. College sections"
             embedded
             renderBanner={(tab) => {
               if (tab.id !== "subjects") return null;
@@ -602,7 +741,7 @@ export function UniversitySection() {
                           href={juniorCollege.videoUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-2 bg-purple-700 hover:bg-purple-800 text-white font-medium px-5 py-2.5 rounded-md transition-colors text-sm"
+                          className="inline-flex items-center gap-2 bg-purple-700 hover:bg-purple-800 text-white font-medium min-h-[44px] px-5 py-2.5 rounded-md transition-colors text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-600 focus-visible:ring-offset-2"
                         >
                           <Play className="h-4 w-4 fill-white" />
                           Watch on YouTube

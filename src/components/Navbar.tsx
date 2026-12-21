@@ -29,6 +29,15 @@ export function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setMobileOpen(false);
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [mobileOpen]);
+
   const handleLinkClick = () => {
     setMobileOpen(false);
   };
@@ -36,7 +45,10 @@ export function Navbar() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/90 backdrop-blur-sm shadow-md py-2">
       <div className="container px-4 md:px-6 mx-auto flex items-center justify-between">
-        <a href="#hero" className="flex items-center gap-2 shrink-0">
+        <a
+          href="#hero"
+          className="flex items-center gap-2 shrink-0 min-h-[44px] py-1.5 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
+        >
           <span className="text-xl font-bold gradient-text">
             {portfolioData.profile.name}
           </span>
@@ -46,14 +58,18 @@ export function Navbar() {
           </span>
         </a>
 
-        <nav className="hidden lg:flex items-center space-x-1">
+        <nav
+          aria-label="Primary navigation"
+          className="hidden lg:flex items-center space-x-1"
+        >
           {portfolioData.navLinks.map((link) => {
             const isActive = activeId === link.id;
             return (
               <a
                 key={link.id}
                 href={`#${link.id}`}
-                className={`px-3 py-2 text-sm font-medium rounded-md transition-colors ${
+                aria-current={isActive ? "page" : undefined}
+                className={`px-3 py-2 text-sm font-medium rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
                   isActive
                     ? "text-emerald-700 bg-emerald-50"
                     : "text-sand-700 hover:text-emerald-700 hover:bg-sand-50"
@@ -67,26 +83,31 @@ export function Navbar() {
 
         <button
           type="button"
-          aria-label="Toggle menu"
+          aria-label={mobileOpen ? "Close menu" : "Open menu"}
           aria-expanded={mobileOpen}
+          aria-controls="mobile-navigation"
           onClick={() => setMobileOpen((prev) => !prev)}
-          className="lg:hidden p-2 rounded-md text-sand-700 hover:text-emerald-700 hover:bg-sand-50 transition-colors"
+          className="lg:hidden min-h-[44px] min-w-[44px] flex items-center justify-center rounded-md text-sand-700 hover:text-emerald-700 hover:bg-sand-50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
         >
           {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
         </button>
       </div>
 
       {mobileOpen && (
-        <div className="lg:hidden absolute top-full left-0 right-0 bg-white shadow-lg border-t border-sand-200 px-4 py-3">
-          <nav className="flex flex-col space-y-1">
+        <div
+          id="mobile-navigation"
+          className="lg:hidden absolute top-full left-0 right-0 bg-white shadow-lg border-t border-sand-200 px-4 py-3 max-h-[calc(100vh-4rem)] overflow-y-auto"
+        >
+          <nav aria-label="Mobile navigation" className="flex flex-col space-y-1">
             {portfolioData.navLinks.map((link) => {
               const isActive = activeId === link.id;
               return (
                 <a
                   key={link.id}
                   href={`#${link.id}`}
+                  aria-current={isActive ? "page" : undefined}
                   onClick={handleLinkClick}
-                  className={`px-4 py-2.5 text-sm font-medium rounded-md transition-colors ${
+                  className={`min-h-[44px] flex items-center px-4 py-2.5 text-sm font-medium rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
                     isActive
                       ? "text-emerald-700 bg-emerald-50"
                       : "text-sand-700 hover:text-emerald-700 hover:bg-sand-50"

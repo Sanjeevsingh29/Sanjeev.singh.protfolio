@@ -12,7 +12,7 @@ const iconMap: Record<SkillItem["icon"], typeof Shield> = {
 
 export function SkillsSection() {
   return (
-    <section id="skills" className="py-20 bg-gradient-to-b from-slate-50 to-white">
+    <section id="skills" className="scroll-mt-20 py-20 bg-gradient-to-b from-slate-50 to-white">
       <div className="container px-4 md:px-6 mx-auto">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-navy-900 mb-4">
