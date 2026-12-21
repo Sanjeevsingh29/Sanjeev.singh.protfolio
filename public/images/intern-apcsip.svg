@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <rect width="200" height="200" rx="100" fill="#ecfdf5"/>
+  <path d="M100 32l52 20v46c0 35-22 61-52 72-30-11-52-37-52-72V52l52-20z" fill="#047857"/>
+  <path d="M100 48l38 14v34c0 25-16 44-38 53-22-9-38-28-38-53V62l38-14z" fill="#10b981"/>
+  <text x="100" y="108" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800">APCSIP</text>
+  <text x="100" y="126" text-anchor="middle" fill="#ecfdf5" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700">CYBER CELL</text>
+</svg>

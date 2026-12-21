@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" fill="none">
+  <defs>
+    <linearGradient id="bg-math" x1="0" y1="0" x2="360" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="55%" stop-color="#3730a3"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="spine-math" x1="0" y1="0" x2="22" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="85%" stop-color="#000000" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="480" fill="url(#bg-math)"/>
+  <circle cx="300" cy="90" r="135" fill="#818cf8" fill-opacity="0.14"/>
+  <rect width="22" height="480" fill="url(#spine-math)"/>
+  <line x1="18" y1="0" x2="18" y2="480" stroke="#c7d2fe" stroke-opacity="0.22" stroke-width="1"/>
+  <rect x="30" y="22" width="308" height="436" rx="8" stroke="#a5b4fc" stroke-opacity="0.3" stroke-width="1.2"/>
+
+  <rect x="46" y="38" width="142" height="22" rx="11" fill="#ffffff" fill-opacity="0.14"/>
+  <text x="117" y="53" text-anchor="middle" fill="#e0e7ff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">STANDARD XII • SCIENCE</text>
+  <text x="46" y="102" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="1">MATHEMATICS</text>
+  <text x="46" y="124" fill="#c7d2fe" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="0.6">Calculus, Vectors &amp; Probability</text>
+  <line x1="46" y1="142" x2="322" y2="142" stroke="#a5b4fc" stroke-opacity="0.4" stroke-width="1"/>
+
+  <!-- Subtle coordinate axes + grid -->
+  <line x1="60" y1="274" x2="314" y2="274" stroke="#a5b4fc" stroke-opacity="0.35" stroke-width="1.5"/>
+  <line x1="188" y1="168" x2="188" y2="378" stroke="#a5b4fc" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="188" cy="274" r="76" stroke="#c7d2fe" stroke-opacity="0.25" stroke-dasharray="4 5"/>
+
+  <!-- 3D Geometric Polyhedron -->
+  <polygon points="188,184 268,242 238,334 138,334 108,242" fill="#6366f1" fill-opacity="0.22" stroke="#c7d2fe" stroke-width="2"/>
+  <polygon points="188,184 238,334 138,334" stroke="#818cf8" stroke-opacity="0.7" stroke-width="1.5" fill="none"/>
+  <line x1="108" y1="242" x2="268" y2="242" stroke="#818cf8" stroke-opacity="0.6" stroke-width="1.5"/>
+
+  <!-- Golden Calculus Curve -->
+  <path d="M56 322 C96 206, 152 362, 188 274 S270 198, 314 232" stroke="#fbbf24" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+  <circle cx="188" cy="274" r="5" fill="#fbbf24"/>
+  <text x="64" y="206" fill="#fde68a" font-family="Georgia, serif" font-size="26" font-style="italic" opacity="0.85">∫ f(x)dx</text>
+  <text x="242" y="366" fill="#e0e7ff" font-family="Georgia, serif" font-size="22" font-style="italic" opacity="0.75">Σ π</text>
+
+  <line x1="46" y1="406" x2="322" y2="406" stroke="#a5b4fc" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="46" y="428" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8">CLASS 12 TEXTBOOK</text>
+</svg>

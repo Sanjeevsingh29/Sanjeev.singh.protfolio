@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" fill="none">
+    <defs>
+      <linearGradient id="cg" x1="0" y1="0" x2="480" y2="260" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#ea580c"/>
+        <stop offset="100%" stop-color="#9a3412"/>
+      </linearGradient>
+    </defs>
+    <rect width="480" height="260" fill="url(#cg)"/>
+    <circle cx="420" cy="40" r="95" fill="#ffffff" fill-opacity="0.1"/>
+    <circle cx="60" cy="230" r="80" fill="#ffffff" fill-opacity="0.08"/>
+    <rect x="28" y="28" width="424" height="204" rx="14" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" fill="#0f172a" fill-opacity="0.22"/>
+    <text x="240" y="108" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="2">ORACLE</text>
+    <rect x="140" y="128" width="200" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.45"/>
+    <text x="240" y="168" text-anchor="middle" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="600">OCI Foundations</text>
+    <text x="240" y="202" text-anchor="middle" fill="#e2e8f0" font-family="Inter, Arial, sans-serif" font-size="12" letter-spacing="1.5">VERIFIED CREDENTIAL</text>
+  </svg>

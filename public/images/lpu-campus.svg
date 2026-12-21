@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" fill="none">
+  <defs>
+    <linearGradient id="ug" x1="0" y1="0" x2="480" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#581c87"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="420" fill="url(#ug)"/>
+  <circle cx="380" cy="80" r="110" fill="#a855f7" fill-opacity="0.2"/>
+  <rect x="64" y="160" width="352" height="170" rx="8" fill="#f8fafc" fill-opacity="0.12" stroke="#e9d5ff" stroke-opacity="0.35"/>
+  <polygon points="240,86 410,160 70,160" fill="#c084fc" fill-opacity="0.35" stroke="#e9d5ff" stroke-opacity="0.5"/>
+  <rect x="110" y="190" width="44" height="110" rx="4" fill="#e9d5ff" fill-opacity="0.3"/>
+  <rect x="180" y="190" width="44" height="110" rx="4" fill="#e9d5ff" fill-opacity="0.3"/>
+  <rect x="256" y="190" width="44" height="110" rx="4" fill="#e9d5ff" fill-opacity="0.3"/>
+  <rect x="326" y="190" width="44" height="110" rx="4" fill="#e9d5ff" fill-opacity="0.3"/>
+  <text x="240" y="368" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">LPU • Phagwara</text>
+  <text x="240" y="392" text-anchor="middle" fill="#d8b4fe" font-family="Inter, Arial, sans-serif" font-size="13">B.Tech CSE (Cybersecurity &amp; Blockchain)</text>
+</svg>

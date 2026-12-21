@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" fill="none">
+    <defs>
+      <linearGradient id="tg" x1="0" y1="0" x2="960" y2="320" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#1e1b4b"/>
+        <stop offset="100%" stop-color="#581c87"/>
+      </linearGradient>
+    </defs>
+    <rect width="960" height="320" fill="url(#tg)"/>
+    <circle cx="890" cy="50" r="90" fill="#ffffff" fill-opacity="0.1"/>
+    <circle cx="70" cy="280" r="70" fill="#ffffff" fill-opacity="0.08"/>
+    <rect x="24" y="24" width="912" height="272" rx="14" stroke="#ffffff" stroke-opacity="0.25" fill="#000000" fill-opacity="0.15"/>
+    <text x="480" y="168" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">Cybersecurity &amp; Blockchain Specialization</text>
+  </svg>

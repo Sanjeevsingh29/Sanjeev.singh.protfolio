@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" fill="none">
+  <defs>
+    <linearGradient id="bg-chem" x1="0" y1="0" x2="360" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="55%" stop-color="#115e59"/>
+      <stop offset="100%" stop-color="#042f2e"/>
+    </linearGradient>
+    <linearGradient id="spine-chem" x1="0" y1="0" x2="22" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="85%" stop-color="#000000" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="480" fill="url(#bg-chem)"/>
+  <circle cx="300" cy="110" r="130" fill="#2dd4bf" fill-opacity="0.14"/>
+  <circle cx="80" cy="400" r="110" fill="#5eead4" fill-opacity="0.1"/>
+  <rect width="22" height="480" fill="url(#spine-chem)"/>
+  <line x1="18" y1="0" x2="18" y2="480" stroke="#99f6e4" stroke-opacity="0.22" stroke-width="1"/>
+  <rect x="30" y="22" width="308" height="436" rx="8" stroke="#5eead4" stroke-opacity="0.3" stroke-width="1.2"/>
+
+  <rect x="46" y="38" width="142" height="22" rx="11" fill="#ffffff" fill-opacity="0.14"/>
+  <text x="117" y="53" text-anchor="middle" fill="#ccfbf1" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">STANDARD XII • SCIENCE</text>
+  <text x="46" y="102" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="35" font-weight="800" letter-spacing="1.2">CHEMISTRY</text>
+  <text x="46" y="124" fill="#99f6e4" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="0.6">Physical, Organic &amp; Coordination</text>
+  <line x1="46" y1="142" x2="322" y2="142" stroke="#5eead4" stroke-opacity="0.4" stroke-width="1"/>
+
+  <!-- Benzene Molecular Hexagons -->
+  <polygon points="145,190 192,216 192,270 145,296 98,270 98,216" stroke="#5eead4" stroke-width="2.5" fill="#14b8a6" fill-opacity="0.14"/>
+  <circle cx="145" cy="243" r="24" stroke="#99f6e4" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="145" y1="190" x2="145" y2="165" stroke="#5eead4" stroke-width="2"/>
+  <circle cx="145" cy="162" r="6" fill="#5eead4"/>
+  <line x1="192" y1="216" x2="222" y2="200" stroke="#5eead4" stroke-width="2"/>
+  <circle cx="226" cy="198" r="6" fill="#2dd4bf"/>
+
+  <!-- Volumetric Erlenmeyer Flask -->
+  <path d="M236 226h32v28l34 68c4 8-2 18-11 18h-78c-9 0-15-10-11-18l34-68v-28z" fill="#0f172a" fill-opacity="0.28" stroke="#99f6e4" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="230" y1="226" x2="274" y2="226" stroke="#ccfbf1" stroke-width="3" stroke-linecap="round"/>
+  <path d="M214 304h76l10 20c3 6-1 14-8 14h-80c-7 0-11-8-8-14l10-20z" fill="#2dd4bf" fill-opacity="0.55"/>
+  <circle cx="244" cy="292" r="4" fill="#ccfbf1"/>
+  <circle cx="262" cy="280" r="5" fill="#99f6e4"/>
+  <circle cx="250" cy="264" r="3" fill="#ccfbf1"/>
+
+  <!-- Lattice accent bottom left -->
+  <circle cx="76" cy="340" r="8" stroke="#5eead4" stroke-width="2"/>
+  <circle cx="116" cy="356" r="6" fill="#2dd4bf" fill-opacity="0.65"/>
+  <line x1="84" y1="343" x2="110" y2="353" stroke="#5eead4" stroke-width="1.8"/>
+
+  <line x1="46" y1="406" x2="322" y2="406" stroke="#5eead4" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="46" y="428" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8">CLASS 12 TEXTBOOK</text>
+</svg>

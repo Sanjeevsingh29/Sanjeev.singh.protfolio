@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g1)"/>
+  <circle cx="540" cy="60" r="120" fill="#10b981" fill-opacity="0.16"/>
+  <rect x="44" y="42" width="552" height="276" rx="16" fill="#0f172a" fill-opacity="0.82" stroke="#34d399" stroke-opacity="0.35"/>
+  <circle cx="72" cy="68" r="6" fill="#f87171"/><circle cx="92" cy="68" r="6" fill="#fbbf24"/><circle cx="112" cy="68" r="6" fill="#34d399"/>
+  <rect x="72" y="96" width="220" height="190" rx="12" fill="#1e293b" stroke="#334155"/>
+  <path d="M126 170h32l14-28 18 52 14-24h34" stroke="#34d399" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="182" y="232" text-anchor="middle" fill="#e2e8f0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">AI / OCR Medical Scan</text>
+  <text x="182" y="254" text-anchor="middle" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="12">Report Comparison &amp; Q&amp;A</text>
+  <rect x="314" y="96" width="254" height="86" rx="12" fill="#065f46" fill-opacity="0.55" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="334" y="130" fill="#a7f3d0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600">DISEASE RISK DETECTION</text>
+  <text x="334" y="158" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">Aarogya-AI</text>
+  <rect x="314" y="198" width="254" height="88" rx="12" fill="#1e293b" stroke="#334155"/>
+  <rect x="334" y="218" width="120" height="10" rx="5" fill="#34d399"/>
+  <rect x="334" y="240" width="180" height="8" rx="4" fill="#475569"/>
+  <rect x="334" y="258" width="150" height="8" rx="4" fill="#475569"/>
+</svg>

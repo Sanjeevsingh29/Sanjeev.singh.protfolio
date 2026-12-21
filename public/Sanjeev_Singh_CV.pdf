@@ -1,0 +1,79 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 4768 >>
+stream
+BT /F2 18 Tf 0.18 0.22 0.55 rg 48 755 Td (SANJEEV SINGH) Tj ET
+BT /F1 9.5 Tf 0.1 0.12 0.16 rg 48 732.5 Td (LinkedIn: Sanjeev Singh   |   Email: singhsanjeev9525@gmail.com) Tj ET
+BT /F1 9.5 Tf 0.1 0.12 0.16 rg 48 718.5 Td (GitHub: sanjeev_singh29   |   Mobile: +91 9525323361) Tj ET
+BT /F2 11 Tf 0.18 0.22 0.55 rg 48 696.5 Td (SKILLS) Tj ET
+0.75 0.78 0.85 RG 0.6 w 48 692.5 m 564 692.5 l S
+BT /F1 9.5 Tf 0.1 0.12 0.16 rg 48 675 Td (- Languages: C++, JavaScript, C, PHP) Tj ET
+BT /F1 9.5 Tf 0.1 0.12 0.16 rg 48 661 Td (- Frameworks: HTML, CSS, React) Tj ET
+BT /F1 9.5 Tf 0.1 0.12 0.16 rg 48 647 Td (- Tools/Platforms: Kali Linux, Codex, Antigravity, GitHub) Tj ET
+BT /F1 9.5 Tf 0.1 0.12 0.16 rg 48 633 Td (- Soft Skills: Problem-Solving, Team Player, Adaptability) Tj ET
+BT /F2 11 Tf 0.18 0.22 0.55 rg 48 611 Td (INTERNSHIP) Tj ET
+0.75 0.78 0.85 RG 0.6 w 48 607 m 564 607 l S
+BT /F2 9.5 Tf 0.1 0.12 0.16 rg 48 589.5 Td (APCSIP \(Amroha Police Cybersecurity Internship Program\) | Certificate   \(May 2026\)) Tj ET
+BT /F1 9 Tf 0.1 0.12 0.16 rg 48 575.5 Td (- Learned practical cybercrime investigation, digital evidence analysis, and cybersecurity awareness.) Tj ET
+BT /F1 9 Tf 0.1 0.12 0.16 rg 48 562 Td (- Gained hands-on knowledge of investigating phishing, social engineering, and online fraud cases.) Tj ET
+BT /F1 9 Tf 0.1 0.12 0.16 rg 48 548.5 Td (- Learned digital forensics, threat identification, evidence documentation, and incident response.) Tj ET
+BT /F2 11 Tf 0.18 0.22 0.55 rg 48 527 Td (PROJECTS) Tj ET
+0.75 0.78 0.85 RG 0.6 w 48 523 m 564 523 l S
+BT /F2 9.5 Tf 0.1 0.12 0.16 rg 48 505.5 Td (Aarogya-AI - AI Powered Health Analysis & Disease Risk Detection | Live   \(Sep 2026\)) Tj ET
+BT /F1 9 Tf 0.1 0.12 0.16 rg 48 491.5 Td (- AI-powered web health companion analyzing medical reports with patient-friendly insights.) Tj ET
+BT /F1 9 Tf 0.1 0.12 0.16 rg 48 478 Td (- Integrated AI/OCR, ML, report comparison, health Q&A, and automatic doctor-question generation.) Tj ET
+BT /F1 9 Tf 0.1 0.12 0.16 rg 48 464.5 Td (- Tech Stack: React, TypeScript, JavaScript, Tailwind CSS, Vite, AI/OCR, Machine Learning, REST APIs) Tj ET
+BT /F2 9.5 Tf 0.1 0.12 0.16 rg 48 447 Td (ThreatByt - URL Scanning | Live   \(Jan 2026\)) Tj ET
+BT /F1 9 Tf 0.1 0.12 0.16 rg 48 433 Td (- AI-powered cybersecurity platform detecting phishing URLs, scam websites, and web threats.) Tj ET
+BT /F1 9 Tf 0.1 0.12 0.16 rg 48 419.5 Td (- Implemented automated risk scoring and layered threat analysis with explainable security verdicts.) Tj ET
+BT /F1 9 Tf 0.1 0.12 0.16 rg 48 406 Td (- Tech Stack: Python, Flask, JavaScript, HTML/CSS, Machine Learning, REST APIs, Threat Intelligence APIs) Tj ET
+BT /F2 11 Tf 0.18 0.22 0.55 rg 48 384.5 Td (CERTIFICATIONS) Tj ET
+0.75 0.78 0.85 RG 0.6 w 48 380.5 m 564 380.5 l S
+BT /F1 9.2 Tf 0.1 0.12 0.16 rg 48 363 Td (- CompTIA Network+ - CompTIA \(Ongoing\)) Tj ET
+BT /F1 9.2 Tf 0.1 0.12 0.16 rg 48 349.3 Td (- Oracle Cloud Infrastructure Certified Foundations Associate - Oracle \(Aug 2026\)) Tj ET
+BT /F1 9.2 Tf 0.1 0.12 0.16 rg 48 335.6 Td (- Cyber Security Overview - Infosys \(May 2026\)) Tj ET
+BT /F1 9.2 Tf 0.1 0.12 0.16 rg 48 321.90000000000003 Td (- Ministry of Youth Affairs & Sports - My Bharat \(Oct 2025\)) Tj ET
+BT /F1 9.2 Tf 0.1 0.12 0.16 rg 48 308.20000000000005 Td (- C++ Programming - Infosys \(Aug 2025\)) Tj ET
+BT /F1 9.2 Tf 0.1 0.12 0.16 rg 48 294.50000000000006 Td (- Ethical Hacking - SKILLERA \(Jan 2025\)) Tj ET
+BT /F1 9.2 Tf 0.1 0.12 0.16 rg 48 280.80000000000007 Td (- Linux Command & Shell Scripting - SKILLERA \(Nov 2024\)) Tj ET
+BT /F2 11 Tf 0.18 0.22 0.55 rg 48 259.1000000000001 Td (ACHIEVEMENTS) Tj ET
+0.75 0.78 0.85 RG 0.6 w 48 255.10000000000008 m 564 255.10000000000008 l S
+BT /F1 9.2 Tf 0.1 0.12 0.16 rg 48 237.60000000000008 Td (- Secured Top 10 Global Rank \(July 2026\) - Top 20 TryHackMe Room Solver Hands-on Cybersecurity Practice.) Tj ET
+BT /F1 9.2 Tf 0.1 0.12 0.16 rg 48 223.9000000000001 Td (- Road Race Marathon \(Aug 2022\) - Secured 7th position in the 7 KM District-Level Marathon.) Tj ET
+BT /F2 11 Tf 0.18 0.22 0.55 rg 48 202.2000000000001 Td (EDUCATION) Tj ET
+0.75 0.78 0.85 RG 0.6 w 48 198.2000000000001 m 564 198.2000000000001 l S
+BT /F2 9.5 Tf 0.1 0.12 0.16 rg 48 180.7000000000001 Td (Lovely Professional University, Phagwara, Punjab \(Since July 2024\)) Tj ET
+BT /F1 9.2 Tf 0.1 0.12 0.16 rg 48 166.7000000000001 Td (Bachelor of Technology - Computer Science and Engineering \(Cybersecurity & Blockchain\)) Tj ET
+BT /F1 9.2 Tf 0.1 0.12 0.16 rg 48 153.0000000000001 Td (Sanskruti Jr. College, Mumbai, Maharashtra \(April 2022 - May 2024\) | Intermediate) Tj ET
+BT /F1 9.2 Tf 0.1 0.12 0.16 rg 48 139.30000000000013 Td (Atharv Academy, Mumbai, Maharashtra \(April 2021 - May 2022\) | Matriculation) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000005071 00000 n 
+0000005141 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5216
+%%EOF

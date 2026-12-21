@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" fill="none">
+  <defs>
+    <linearGradient id="bg-phys" x1="0" y1="0" x2="360" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="55%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="22" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="85%" stop-color="#000000" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="480" fill="url(#bg-phys)"/>
+  <circle cx="310" cy="80" r="140" fill="#60a5fa" fill-opacity="0.12"/>
+  <circle cx="60" cy="430" r="120" fill="#38bdf8" fill-opacity="0.1"/>
+  <rect width="22" height="480" fill="url(#spine)"/>
+  <line x1="18" y1="0" x2="18" y2="480" stroke="#93c5fd" stroke-opacity="0.22" stroke-width="1"/>
+  <rect x="30" y="22" width="308" height="436" rx="8" stroke="#93c5fd" stroke-opacity="0.3" stroke-width="1.2"/>
+  <rect x="46" y="38" width="142" height="22" rx="11" fill="#ffffff" fill-opacity="0.14"/>
+  <text x="117" y="53" text-anchor="middle" fill="#e0f2fe" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">STANDARD XII • SCIENCE</text>
+  <text x="46" y="102" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="1.5">PHYSICS</text>
+  <text x="46" y="124" fill="#bae6fd" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="0.6">Optics, Electromagnetism &amp; Quantum</text>
+  <line x1="46" y1="142" x2="322" y2="142" stroke="#60a5fa" stroke-opacity="0.4" stroke-width="1"/>
+
+  <!-- Bohr orbits backdrop -->
+  <ellipse cx="192" cy="272" rx="108" ry="38" transform="rotate(-28 192 272)" stroke="#60a5fa" stroke-opacity="0.32" stroke-width="1.5"/>
+  <ellipse cx="192" cy="272" rx="108" ry="38" transform="rotate(28 192 272)" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.5"/>
+  <circle cx="192" cy="272" r="96" stroke="#93c5fd" stroke-opacity="0.18" stroke-dasharray="4 6"/>
+
+  <!-- Glass Prism + Refracted Rainbow Beam -->
+  <line x1="48" y1="296" x2="152" y2="262" stroke="#ffffff" stroke-width="3.5" stroke-opacity="0.92"/>
+  <polygon points="186,192 126,318 246,318" fill="#e0f2fe" fill-opacity="0.16" stroke="#bae6fd" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="152" y1="262" x2="212" y2="254" stroke="#ffffff" stroke-width="2" stroke-opacity="0.5"/>
+  <line x1="212" y1="254" x2="318" y2="226" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+  <line x1="214" y1="258" x2="318" y2="242" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+  <line x1="216" y1="262" x2="318" y2="258" stroke="#facc15" stroke-width="3" stroke-linecap="round"/>
+  <line x1="218" y1="266" x2="318" y2="274" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+  <line x1="220" y1="270" x2="318" y2="290" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+  <line x1="222" y1="274" x2="318" y2="306" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Wave curve -->
+  <path d="M54 374 Q90 348 126 374 T198 374 T270 374 T318 374" stroke="#7dd3fc" stroke-opacity="0.6" stroke-width="2" fill="none"/>
+
+  <line x1="46" y1="406" x2="322" y2="406" stroke="#60a5fa" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="46" y="428" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8">CLASS 12 TEXTBOOK</text>
+</svg>

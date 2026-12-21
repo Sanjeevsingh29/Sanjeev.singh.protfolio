@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" fill="none">
+  <defs>
+    <linearGradient id="bg-bio" x1="0" y1="0" x2="360" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="55%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+    <linearGradient id="spine-bio" x1="0" y1="0" x2="22" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="85%" stop-color="#000000" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="480" fill="url(#bg-bio)"/>
+  <circle cx="290" cy="100" r="130" fill="#34d399" fill-opacity="0.14"/>
+  <circle cx="80" cy="400" r="110" fill="#a7f3d0" fill-opacity="0.09"/>
+  <rect width="22" height="480" fill="url(#spine-bio)"/>
+  <line x1="18" y1="0" x2="18" y2="480" stroke="#a7f3d0" stroke-opacity="0.22" stroke-width="1"/>
+  <rect x="30" y="22" width="308" height="436" rx="8" stroke="#6ee7b7" stroke-opacity="0.3" stroke-width="1.2"/>
+
+  <rect x="46" y="38" width="142" height="22" rx="11" fill="#ffffff" fill-opacity="0.14"/>
+  <text x="117" y="53" text-anchor="middle" fill="#d1fae5" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">STANDARD XII • SCIENCE</text>
+  <text x="46" y="102" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="1.5">BIOLOGY</text>
+  <text x="46" y="124" fill="#a7f3d0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="0.6">Genetics, Physiology &amp; Biotech</text>
+  <line x1="46" y1="142" x2="322" y2="142" stroke="#6ee7b7" stroke-opacity="0.4" stroke-width="1"/>
+
+  <!-- Cell Circle Graphic Left -->
+  <circle cx="114" cy="284" r="56" fill="#064e3b" fill-opacity="0.55" stroke="#6ee7b7" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="114" cy="284" r="22" fill="#34d399" fill-opacity="0.25" stroke="#a7f3d0" stroke-width="1.8"/>
+  <circle cx="114" cy="284" r="7" fill="#fde68a"/>
+  <ellipse cx="90" cy="252" rx="11" ry="5" transform="rotate(-30 90 252)" stroke="#6ee7b7" stroke-width="1.5"/>
+
+  <!-- Luminous DNA Double Helix Right -->
+  <path d="M214 176 C268 206, 268 236, 214 266 C160 296, 160 326, 214 356 C250 376, 250 386, 232 392" stroke="#a7f3d0" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <path d="M268 176 C214 206, 214 236, 268 266 C322 296, 322 326, 268 356 C232 376, 232 386, 250 392" stroke="#34d399" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <line x1="226" y1="194" x2="256" y2="194" stroke="#fde68a" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="238" y1="216" x2="244" y2="216" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="226" y1="244" x2="256" y2="244" stroke="#fde68a" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="198" y1="286" x2="284" y2="286" stroke="#a7f3d0" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="188" y1="312" x2="294" y2="312" stroke="#fde68a" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="198" y1="336" x2="284" y2="336" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="226" y1="362" x2="256" y2="362" stroke="#a7f3d0" stroke-width="2.5" stroke-linecap="round"/>
+
+  <line x1="46" y1="406" x2="322" y2="406" stroke="#6ee7b7" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="46" y="428" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8">CLASS 12 TEXTBOOK</text>
+</svg>

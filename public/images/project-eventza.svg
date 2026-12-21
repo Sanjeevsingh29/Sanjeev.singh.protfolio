@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="evBg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b0764"/>
+      <stop offset="55%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#evBg)"/>
+  <circle cx="545" cy="70" r="120" fill="#a855f7" fill-opacity="0.18"/>
+  <circle cx="95" cy="310" r="110" fill="#10b981" fill-opacity="0.14"/>
+  <rect x="44" y="42" width="552" height="276" rx="16" fill="#0f172a" fill-opacity="0.86" stroke="#c084fc" stroke-opacity="0.35"/>
+  <circle cx="72" cy="68" r="6" fill="#f87171"/>
+  <circle cx="92" cy="68" r="6" fill="#fbbf24"/>
+  <circle cx="112" cy="68" r="6" fill="#34d399"/>
+  <text x="72" y="114" fill="#d8b4fe" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">EVENT BOOKING &amp; MANAGEMENT</text>
+  <text x="72" y="152" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">Eventza</text>
+  <text x="72" y="178" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="13">Catering • Chefs • Decor • Entertainment • Equipment</text>
+  <rect x="72" y="206" width="150" height="78" rx="10" fill="#1e293b" stroke="#475569"/>
+  <text x="90" y="236" fill="#34d399" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">BOOKING HUB</text>
+  <rect x="90" y="248" width="96" height="8" rx="4" fill="#475569"/>
+  <rect x="90" y="264" width="70" height="8" rx="4" fill="#334155"/>
+  <rect x="242" y="206" width="150" height="78" rx="10" fill="#1e293b" stroke="#475569"/>
+  <text x="260" y="236" fill="#c084fc" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">ADMIN REVIEW</text>
+  <rect x="260" y="248" width="104" height="8" rx="4" fill="#475569"/>
+  <rect x="260" y="264" width="62" height="8" rx="4" fill="#334155"/>
+  <rect x="412" y="206" width="152" height="78" rx="10" fill="#065f46" fill-opacity="0.45" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="430" y="236" fill="#a7f3d0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">SUPABASE AUTH</text>
+  <text x="430" y="262" fill="#ecfdf5" font-family="Inter, Arial, sans-serif" font-size="12">Google OAuth Ready</text>
+</svg>
