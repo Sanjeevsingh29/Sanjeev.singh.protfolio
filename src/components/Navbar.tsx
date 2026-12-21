@@ -49,18 +49,18 @@ export function Navbar() {
           href="#hero"
           className="flex items-center gap-2 shrink-0 min-h-[44px] py-1.5 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
         >
-          <span className="text-xl font-bold gradient-text">
+          <span className="text-lg xl:text-xl font-bold gradient-text">
             {portfolioData.profile.name}
           </span>
-          <span className="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-800">
-            <Shield className="h-3 w-3 mr-1" />
-            Security &amp; AI
+          <span className="hidden sm:inline-flex items-center px-2 xl:px-2.5 py-0.5 rounded-full text-[11px] xl:text-xs font-medium bg-emerald-100 text-emerald-800 whitespace-nowrap">
+            <Shield className="h-3 w-3 mr-1 shrink-0" />
+            {portfolioData.profile.badgeText}
           </span>
         </a>
 
         <nav
           aria-label="Primary navigation"
-          className="hidden lg:flex items-center space-x-1"
+          className="hidden lg:flex items-center space-x-0.5 xl:space-x-1"
         >
           {portfolioData.navLinks.map((link) => {
             const isActive = activeId === link.id;
@@ -69,7 +69,7 @@ export function Navbar() {
                 key={link.id}
                 href={`#${link.id}`}
                 aria-current={isActive ? "page" : undefined}
-                className={`px-3 py-2 text-sm font-medium rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
+                className={`px-2 xl:px-3 py-2 text-[13px] xl:text-sm font-medium whitespace-nowrap rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
                   isActive
                     ? "text-emerald-700 bg-emerald-50"
                     : "text-sand-700 hover:text-emerald-700 hover:bg-sand-50"
