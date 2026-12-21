@@ -171,6 +171,7 @@ export interface EntrepreneurshipHighlight {
 }
 
 export const portfolioData = {
+  siteUrl: "https://sanjeevsinghprotfolio.vercel.app",
   profile: {
     name: "Sanjeev Singh",
     initials: "SS",

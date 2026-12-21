@@ -16,7 +16,7 @@ export function HeroSection() {
             <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-xl transition-transform duration-500 hover:scale-105 group bg-emerald-950">
               <img
                 src={profile.avatar}
-                alt={profile.name}
+                alt={`${profile.name} — ${profile.headline}`}
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
               />
             </div>
